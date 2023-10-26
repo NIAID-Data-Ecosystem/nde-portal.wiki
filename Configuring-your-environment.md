@@ -17,7 +17,7 @@ Here is a rundown on how each environment is configured.
 | ----------- | -------------------------------------- | ------------------------------------------ | --------------------------------------------------------------------- |
 | Production  | https://data.niaid.nih.gov             | https://api.data.niaid.nih.gov/v1          | content: http://3.94.51.240/strapi <br/> assets: http://3.94.51.240   |
 | Staging     | https://data-staging.niaid.nih.gov     | https://api-staging.data.niaid.nih.gov/v1  | content: https://data-staging.niaid.nih.gov/strapi <br/> assets: https://d3d1vy3voytpzm.cloudfront.net/strapi |
-| Development | https://d3d1vy3voytpzm.cloudfront.net/ | https://api-staging.data.niaid.nih.gov/v1  | content: https://data-staging.niaid.nih.gov/strapi <br/> assets: https://d3d1vy3voytpzm.cloudfront.net/strapi |
+| Development | https://nde-dev.biothings.io          | https://api.nde-dev.biothings.io/v1        | content: https://data-staging.niaid.nih.gov/strapi <br/> assets: https://d3d1vy3voytpzm.cloudfront.net/strapi |
 
 
 **Note** The staging environment may use either the staging or production version of the NDE API depending on review requirements.
