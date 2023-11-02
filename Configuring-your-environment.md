@@ -2,7 +2,7 @@
 ## About the different environments
 
 We have three instances for the portal.
-- [Development](https://d3d1vy3voytpzm.cloudfront.net/): Used for internal review.
+- [Development](https://nde-dev.biothings.io/): Used for internal review.
 - [Staging](https://data-staging.niaid.nih.gov/): Ready for wider scope of review and last checks before moving to production.
 - [Production](https://data.niaid.nih.gov/): Live production instance.
 
