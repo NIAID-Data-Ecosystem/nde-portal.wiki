@@ -32,15 +32,4 @@ Although it is not recommended, you can choose to ignore any failing tests by ad
 
 For most STRAPI content, changes made in the STRAPI CMS will automatically appear in the portal without requiring any code changes.
 
-However, if the content update involves creating a new route (such as a dynamic page under featured/ or documentation/), you will need to trigger a re-build. For example, if you add a feature page called “Spotlight on Source” with the slug /featured/spotlight-on-source in the STRAPI CMS, you must initiate a re-build. During this build process, the new route will be generated. No code changes are needed for this process.
-
-Additional information about [STRAPI dynamic routes](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Strapi-Content#dynamic-routes).
-
-#### Steps:
-1. Navigate to the [actions](https://github.com/NIAID-Data-Ecosystem/nde-portal/actions) tab. Find the last deployment on the desired branch.
-![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/b19d0883-2493-4024-98e6-34d72e83cb08)
-
-2. Click on re-run all jobs.
-![image](https://github.com/NIAID-Data-Ecosystem/nde-portal/assets/25373313/41ec211b-1a13-4e5d-99f7-1934bc8e2cff)
-
-
+However, if the content update involves creating a new route (such as a dynamic page), [refer to the documentation here](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/Workflow%3A-Creating-content#deploying-content-to-the-portal).
