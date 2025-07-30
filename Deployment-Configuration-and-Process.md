@@ -8,7 +8,9 @@ Here is a rundown of each environment, its corresponding Portal URL, and the ass
 | Staging     | https://data-staging.niaid.nih.gov     | main               |
 | Development | https://nde-dev.biothings.io           | dev                |
 
-You can find additional information about [configuring your environment here](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
+[Relevant Strapi Admin interfaces and API endpoints are documented here](https://github.com/NIAID-Data-Ecosystem/nde-strapi/wiki/routes#environment-routes).
+
+For more details on setup, see the guide on [configuring your environment](https://github.com/NIAID-Data-Ecosystem/nde-portal/wiki/Configuring-your-environment).
 
 ## GitHub Actions and Automatic Deployment
 
