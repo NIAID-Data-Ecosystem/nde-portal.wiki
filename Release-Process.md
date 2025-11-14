@@ -95,3 +95,7 @@ Do not use "Squash and merge" for PRs into prod.
 It’s fine to use squash merges into main if you want, as long as the final squashed commit message is a valid [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/).
 
 If you ever need to skip tests(e.g. include `skip test` in the commit message), but try to avoid this for release-related commits.
+
+### Potential Improvements
+- Use a github action to create the release based on pushes to the `production` branch
+- Only allow merge commits (no squash or rebased) on the `production` branch (in gh settings)
