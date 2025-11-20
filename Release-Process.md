@@ -76,17 +76,6 @@ This updates the [CHANGELOG.md](https://github.com/NIAID-Data-Ecosystem/nde-port
 * Create a new commit and tag (e.g. v1.8.0)
 
 
-### 5. Sync release metadata back to main
-
-Either through a PR or merge:
-1. Merge content from `production` into `main`
-2. The diff should be small consisting mainly of changes to `CHANGELOG.md` and `package.json` (version bump).
-
-After this:
-`main` and `production` are back in sync.
-Both branches show the same version and changelog for the last release.
-
-
 ### Notes & conventions
 
 Do not use "Squash and merge" for PRs into prod.
@@ -99,3 +88,4 @@ If you ever need to skip tests(e.g. include `skip test` in the commit message), 
 ### Potential Improvements
 - Use a github action to create the release based on pushes to the `production` branch
 - Only allow merge commits (no squash or rebased) on the `production` branch (in gh settings)
+- Use github action to generate sitemaps on a regular(weekly) basis and remove sitemap generation command on build.
