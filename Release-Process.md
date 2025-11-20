@@ -52,7 +52,7 @@ Deployment is then performed via AWS (S3 + CloudFront). At this point, the code 
 
 --- 
 
-### 4. Create the release on `production`
+### 4. Create the release on `production` (optional)
 
 After merging the PR and deploying, create a version tag.
 
