@@ -19,6 +19,7 @@ You can view the different [GitHub Actions here](https://github.com/NIAID-Data-E
 When you push a commit to any of the specified branches, automatic deployment executes the following build and testing commands:
 
 * `yarn run build`: Compiles the application for production.
+* `yarn run build:staging`: Compiles the application for staging, omits post build commands.
 * `yarn run serve`: Serves the compiled application.
 * `yarn run test`: Runs the test suite to ensure code quality and functionality.
 
