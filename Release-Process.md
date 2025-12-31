@@ -36,17 +36,11 @@ Generates release information for portal page footer.
 * `yarn generate-metadata-completeness-fields`
 Generates metadata completeness score fields based on [NDE API specifications](https://github.com/NIAID-Data-Ecosystem/nde-crawlers/blob/main/biothings-hub/files/nde-hub/scores.py).
 
-* `yarn generate-dataset-sitemaps`
-Generates sitemaps for datasets of approved sources.
-
 * `yarn build` (uses `.env.production`)
 Builds the Next.js application.
 
 * `yarn test`
 Runs the test suite
-
-* `next-sitemap` (via `postbuild`)
-Generates portal specific sitemaps
 
 Deployment is then performed via AWS (S3 + CloudFront). At this point, the code is deployed to production.
 
@@ -88,4 +82,3 @@ If you ever need to skip tests(e.g. include `skip test` in the commit message), 
 ### Potential Improvements
 - Use a github action to create the release based on pushes to the `production` branch
 - Only allow merge commits (no squash or rebased) on the `production` branch (in gh settings)
-- Use github action to generate sitemaps on a regular(weekly) basis and remove sitemap generation command on build.
